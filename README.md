@@ -2,6 +2,10 @@
 
 A small, dependency-free portfolio site built with HTML and CSS. Open `index.html` in a browser to view it.
 
+## Live site
+
+[View the portfolio on GitHub Pages](https://jonlovessolar-droid.github.io/itgurujon-public/). Pages publishes the repository root from the `jonlovessolar-droid-portfolio-portal` branch.
+
 ## Pages
 
 - `index.html` - Home/about page with the supplied logo
