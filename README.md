@@ -9,6 +9,7 @@ A small, dependency-free portfolio site built with HTML and CSS. Open `index.htm
 ## Pages
 
 - `index.html` - Home/about page with the supplied logo
+- `executive-summary.html` - Professional executive summary
 - `original-software.html` - Software project directory
 - `original-music.html` - Music site preview and link to [digitaljonmusic.com](https://digitaljonmusic.com)
 - `free-tarot.html`, `medicare-medicaid-scanner.html`, and `about-jon.html` - Placeholder pages linked from Original Software
